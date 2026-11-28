@@ -1,4 +1,4 @@
-#Python to Verilog HDL Generator for Cyclone IV FPGA
+# **Python to Verilog HDL Generator for Cyclone IV FPGA**
 
 This repository provides a structured workflow for designing digital hardware in Python and converting it directly into synthesizable Verilog HDL for Intel/Altera Cyclone IV FPGA boards. By leveraging the MyHDL hardware description library, designers can write modular, readable, and maintainable hardware logic in Python while generating pure IEEE 1364 compliant Verilog files ready for compilation in Intel Quartus Prime.
 
